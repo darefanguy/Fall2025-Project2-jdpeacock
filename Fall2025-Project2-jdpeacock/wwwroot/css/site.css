@@ -39,3 +39,22 @@ body {
 #time{
     display:none;
 }
+
+.result {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.result h3 {
+    margin: 0;
+    color: #00bfff;
+}
+
+.result p {
+    color: #ddd;
+}
+
+.result a {
+    text-decoration: none;
+    color: #00bfff;
+}

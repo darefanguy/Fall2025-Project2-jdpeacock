@@ -33,6 +33,9 @@ namespace Fall2025_Project2_jdpeacock.Controllers
         [HttpGet("/search")]
         public async Task<IActionResult> Search(string q)
         {
+            _logger.LogInformation("API Key: " + _config["SearchEngine:ApiKey"]);
+            _logger.LogInformation("CX: " + _config["SearchEngine:CX"]);
+
             if (string.IsNullOrWhiteSpace(q))
             {
                 _logger.LogWarning("Search query was empty.");

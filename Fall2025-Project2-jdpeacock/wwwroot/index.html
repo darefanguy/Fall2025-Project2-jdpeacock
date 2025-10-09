@@ -1,12 +1,30 @@
 ﻿<!DOCTYPE html>
 <html>
 <head>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs" crossorigin="anonymous"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.14.1/jquery-ui.min.js" integrity="sha384-SStJQoPipVtHHnIgUfDI+jTAbSyU+HMbhwt2XRRNpLIRFg9VguopT6Y4+cdOlkqg" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.14.1/themes/vader/jquery-ui.css" integrity="sha384-TzsvD0U9OMl+YTqv9ARnfd39bp1PzqqydWgSozmC5ZrUV8TPMvlZuzVRHthgpcYS" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/site.css" />
     <meta charset="utf-8" />
-    <title></title>
+    <title>Netcrawler</title>
+    <script>
+        $(function () {
+            $("button").button();
+        });
+    </script>
+    <script src="js/site.js"></script>
 </head>
 <body>
-    <h1>NamePlaceholder</h1>
-    <t1>NamePlaceholder</t1>
-    <input type="text" id="query"/>
+    <h1>Netcrawler</h1>
+    <br />
+    <input type="text" id="query" placeholder="Enter text..."/>
+    <br />
+    <br />
+    <button id="searchButton">Search</button>
+    <button id="timeButton">Current Time</button>
+    <div id="searchResults"></div>
+    <div id="time"></div>
+
+    
 </body>
 </html>

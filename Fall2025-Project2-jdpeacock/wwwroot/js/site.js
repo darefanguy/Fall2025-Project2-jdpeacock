@@ -4,7 +4,7 @@
 // Write your JavaScript code.
 const backgrounds = [
     'https://images.unsplash.com/photo-1506744038136-46273834b3fb',
-    'https://images.unsplash.com/photo-1508780709619-79562169bc64',
+    'https://images.unsplash.com/photo-1745730556671-e05fab3df4f1?auto=format&fit=crop&q=80&w=2070&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8',
     'https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6'
 ];
 let bgIndex = 0;

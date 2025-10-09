@@ -35,6 +35,10 @@ body {
   text-align: start;
 }
 
+#engineName{
+    font-family:'Century Gothic';
+}
+
 #searchResults,
 #time{
     display:none;
@@ -47,18 +51,22 @@ body {
 .result {
     margin-bottom: 20px;
     text-align: left;
+    font-family: 'Century Gothic';
 }
 
 .result h3 {
     margin: 0;
     color: blue;
+    font-family:'Century Gothic';
 }
 
 .result p {
     color: white;
+    font-family:'Century Gothic';
 }
 
 .result a {
     text-decoration: none;
     color: #0000EE;
+    font-family:'Century Gothic';
 }
